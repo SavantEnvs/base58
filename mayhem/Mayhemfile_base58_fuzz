@@ -1,0 +1,9 @@
+project: savantenvs/base58
+target: base58-fuzz
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/base58-fuzz/testsuite
+cmds:
+  - cmd: /mayhem/fuzz-base58
+    libfuzzer: true
+    timeout: 30

@@ -1,0 +1,9 @@
+project: savantenvs/base58
+target: fuzz-b58decode-check
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-b58decode-check/testsuite
+cmds:
+  - cmd: /mayhem/fuzz-b58decode-check
+    libfuzzer: true
+    timeout: 30
